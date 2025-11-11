@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home do Projeto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <header class="bg-blue-600 text-white">
+        <div class="container mx-auto flex 
+        justify-between items-center p-4">
+            <h1 class="text-xl font-bold">Meu site</h1>
+            <nav class="space-x-4">
+                <a href="#" class="hover:underline">
+                    Início
+                </a>
+            </nav>
+        </div>
+
+    </header>
+    <section class="bg-blue-500 text-white 
+    text-center py-20 relative">
+    <img src="imagens/image1.jpg" 
+    alt="Imagem" class="absolute inset-0 w-full 
+    h-full object-cover opacity-40">
+        <div class="relative z-10">
+            <h2 class="text-4xl font-bold mb-4">
+                Bem-vindo</h2>
+            <p class="text-lg mb-6">Exemplo de texto 
+                e imagem tailwind</p>
+                <a href="#" class="bg-white text-blue-600 
+                px-6 py-2 rounded-lg shadow hover:bg-gray-200">
+                Saiba mais</a>
+        </div>
+
+    </section>
+    <section class="container mx-auto py-12 
+    px-4 grid gap-6 md:grid-cols-3">
+        <div class="bg-white p-6 rounded-xl shadow 
+        hover:shadow-lg transition">
+            <img src="image2.jpg" alt="Imagem teste" 
+            class="rounded-lg mb-4">
+            <h3 class="text-xl font-semibold mb-2">
+                Tá facil</h3>
+                <p class="text-gray-600">Texto só pra 
+                    complementar</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow 
+        hover:shadow-lg transition">
+            <img src="image2.jpg" alt="Imagem teste" 
+            class="rounded-lg mb-4">
+            <h3 class="text-xl font-semibold mb-2">
+                Tá facil</h3>
+                <p class="text-gray-600">Texto só pra 
+                    complementar</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow 
+        hover:shadow-lg transition">
+            <img src="image2.jpg" alt="Imagem teste" 
+            class="rounded-lg mb-4">
+            <h3 class="text-xl font-semibold mb-2">
+                Tá facil</h3>
+                <p class="text-gray-600">Texto só pra 
+                    complementar</p>
+        </div>
+        </section>
+       
+        <section class="bg-gray-200 py-12">
+            <div class="container mx-auto px-4 max-w-lg">
+              <h2 class="text-2xl font-bold mb-6 text-center">
+                Entre em Contato
+              </h2>
+              <form class="bg-white p-6 rounded-xl shadow space-y-4">
+                <div>
+                  <label for="nome" class="font-medium">Nome</label>
+                  <input type="text" id="nome" name="nome" 
+                         class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>             
+                <div>
+                  <label for="email" class="block mb-1 font-medium">E-mail</label>
+                  <input type="email" id="email" name="email" 
+                         class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div>
+                  <label for="mensagem" class="block mb-1 font-medium">Mensagem</label>
+                  <textarea id="mensagem" name="mensagem" rows="4"
+                         class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                </div>
+                <input type="submit" value="Enviar" 
+                        class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition">
+              </form>
+            </div>
+          </section>
+
+
+        <footer class="bg-blue-600 text-white 
+        text-center py-4">
+            <p> 2025 - Meu site - Todos os 
+                direitos reservados</p>
+
+        </footer>
+    
+</body>
+</html>
